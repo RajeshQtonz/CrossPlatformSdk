@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layout_margin="@dimen/_20sdp"
+    android:orientation="vertical"
+
+    tools:context=".MbitActivity">
+
+
+    <Button
+        android:layout_marginTop="@dimen/_20sdp"
+        android:id="@+id/btnBanner"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Banner"/>
+
+
+    <Button
+        android:id="@+id/btnNativeAdsLarge"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Native Ads Large"/>
+
+
+    <Button
+        android:id="@+id/btnNativeAdsMedim"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Native Ads Medium"/>
+
+    <Button
+        android:id="@+id/btnNativeAdsSmall"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Native Ads Small"/>
+
+    <Button
+        android:id="@+id/btnNativeAdsFull"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Native Ads Full"/>
+
+    <Button
+        android:id="@+id/btnInterAdLoadShow"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Inter Load Show"/>
+
+
+
+</LinearLayout>

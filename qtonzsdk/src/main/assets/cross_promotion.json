@@ -1,0 +1,176 @@
+{
+  "cross_promotion": {
+    "enabled": true,
+    "version": 2,
+    "apps": [
+      {
+        "app_id": "app_001",
+        "app_name": "Amaze GO!",
+        "package_name": "com.blazingappstudio.hair_style",
+        "app_icon": "https://play-lh.googleusercontent.com/if8FX9b5Xc2IfJLSwJs9Gd8CkietQVnCxpm8RKly4G87dJiBrdyBAgsCaVjZ_jW-4unzPv7ccVayfjz16cg72Q=s512",
+        "play_store_url": "https://play.google.com/store/apps/details?id=com.blazingappstudio.hair_style",
+        "enabled": true,
+        "priority": 1,
+        "placements": {
+          "banner": {
+            "enabled": true,
+            "items": [
+              {
+                "id": "CP_AD_0001",
+                "icon": "https://play-lh.googleusercontent.com/if8FX9b5Xc2IfJLSwJs9Gd8CkietQVnCxpm8RKly4G87dJiBrdyBAgsCaVjZ_jW-4unzPv7ccVayfjz16cg72Q=s512",
+                "banner_url": "file:///android_asset/cross_promotion/amaze_banner.jpg",
+                "cta": "Play Now",
+                "cta_color": "#C62828",
+                "cta_text_color": "#FFFFFF",
+                "enabled": true,
+                "title": "Amaze GO!",
+                "description": "Tap to clear the board, solve brain puzzles!",
+                "priority": 1
+              }
+            ]
+          },
+          "native": {
+            "enabled": true,
+            "items": [
+              {
+                "id": "CP_AD_0002",
+                "icon": "https://play-lh.googleusercontent.com/if8FX9b5Xc2IfJLSwJs9Gd8CkietQVnCxpm8RKly4G87dJiBrdyBAgsCaVjZ_jW-4unzPv7ccVayfjz16cg72Q=s512",
+                "cta": "Play Now",
+                "cta_color": "#C62828",
+                "cta_text_color": "#FFFFFF",
+                "enabled": true,
+                "image_url": "file:///android_asset/cross_promotion/amaze_native.jpg",
+                "image_medium_url": "file:///android_asset/cross_promotion/amaze_native.jpg",
+                "image_full_url": "https://play-lh.googleusercontent.com/mTHQQKdlE833qjxl6-NEj13Uh0N-DlksiINnk007WCUn6a64odva8vtTHJ-_mGXJ8hGrPmHhe1Tw2uJPJOImTbI=w1080-h1920",
+                "video_url": "",
+                "title": "Amaze GO!",
+                "description": "Tap to clear the board, solve brain puzzles!",
+                "priority": 1
+              }
+            ]
+          },
+          "interstitial": {
+            "enabled": true,
+            "items": [
+              {
+                "id": "CP_AD_0003",
+                "icon": "https://play-lh.googleusercontent.com/if8FX9b5Xc2IfJLSwJs9Gd8CkietQVnCxpm8RKly4G87dJiBrdyBAgsCaVjZ_jW-4unzPv7ccVayfjz16cg72Q=s512",
+                "cta": "Play Now",
+                "cta_color": "#C62828",
+                "cta_text_color": "#FFFFFF",
+                "enabled": true,
+                "image_url": "https://play-lh.googleusercontent.com/mTHQQKdlE833qjxl6-NEj13Uh0N-DlksiINnk007WCUn6a64odva8vtTHJ-_mGXJ8hGrPmHhe1Tw2uJPJOImTbI=w1080-h1920",
+                "video_url": "",
+                "title": "10000+ Brain Puzzles",
+                "description": "Tap to clear the board, solve brain puzzles!",
+                "priority": 1
+              }
+            ]
+          },
+          "rewarded": {
+            "enabled": true,
+            "items": [
+              {
+                "id": "CP_AD_0005",
+                "icon": "https://play-lh.googleusercontent.com/if8FX9b5Xc2IfJLSwJs9Gd8CkietQVnCxpm8RKly4G87dJiBrdyBAgsCaVjZ_jW-4unzPv7ccVayfjz16cg72Q=s512",
+                "cta": "Play Now",
+                "cta_color": "#C62828",
+                "cta_text_color": "#FFFFFF",
+                "enabled": true,
+                "image_url": "https://play-lh.googleusercontent.com/Z-c_KF2YXzpSw8D15uQ7jIlV0v3HNPTR--ifUTLQSSk79efRLIgcord81sP3rXxzaYT-QPkjaoVfoiQbnXNS8i4=w1080-h1920",
+                "video_url": "",
+                "title": "10000+ Brain Puzzles",
+                "description": "Tap to clear the board, solve brain puzzles!",
+                "priority": 1
+              }
+            ]
+          }
+        }
+      },
+      {
+        "app_id": "app_002",
+        "app_name": "Lyrical Video Status - MBit",
+        "package_name": "com.appdroid.searchbylens",
+        "app_icon": "https://play-lh.googleusercontent.com/hJevJSBspe2MMrHSS1K6QT4J1ysyJNXQoB6vGXIOs7-vWF-zknBN9Cs2PpfTKHhxUOR8Qa1DwZmhUDTDi_BF=s512",
+        "play_store_url": "https://play.google.com/store/apps/details?id=com.appdroid.searchbylens",
+        "enabled": true,
+        "priority": 2,
+        "placements": {
+          "banner": {
+            "enabled": true,
+            "items": [
+              {
+                "id": "CP_AD_0006",
+                "icon": "https://play-lh.googleusercontent.com/hJevJSBspe2MMrHSS1K6QT4J1ysyJNXQoB6vGXIOs7-vWF-zknBN9Cs2PpfTKHhxUOR8Qa1DwZmhUDTDi_BF=s512",
+                "cta": "Install Now",
+                "cta_color": "#FF2D6F",
+                "cta_text_color": "#FFFFFF",
+                "enabled": true,
+                "image_url": "file:///android_asset/cross_promotion/lyric_native.jpg",
+                "banner_url": "file:///android_asset/cross_promotion/01_banner_standard_320x50_hd.png",
+                "title": "Lyrical Video Status",
+                "description": "Make lyrical photo videos with your favourite songs",
+                "priority": 1
+              }
+            ]
+          },
+          "native": {
+            "enabled": true,
+            "items": [
+              {
+                "id": "CP_AD_0007",
+                "icon": "https://play-lh.googleusercontent.com/hJevJSBspe2MMrHSS1K6QT4J1ysyJNXQoB6vGXIOs7-vWF-zknBN9Cs2PpfTKHhxUOR8Qa1DwZmhUDTDi_BF=s512",
+                "cta": "Install Now",
+                "cta_color": "#FF2D6F",
+                "cta_text_color": "#FFFFFF",
+                "enabled": true,
+                "image_url": "file:///android_asset/cross_promotion/02_native_medium_mediaview_1200x628.png",
+                "image_medium_url": "file:///android_asset/cross_promotion/02b_native_medium_300x250_mediaview_900x750.png",
+                "image_full_url": "file:///android_asset/cross_promotion/04_native_full_mediaview_1080x1920.png",
+                "video_url": "",
+                "title": "Lyrical Video Status",
+                "description": "Make lyrical photo videos with your favourite songs",
+                "priority": 1
+              }
+            ]
+          },
+          "interstitial": {
+            "enabled": true,
+            "items": [
+              {
+                "id": "CP_AD_0008",
+                "icon": "https://play-lh.googleusercontent.com/hJevJSBspe2MMrHSS1K6QT4J1ysyJNXQoB6vGXIOs7-vWF-zknBN9Cs2PpfTKHhxUOR8Qa1DwZmhUDTDi_BF=s512",
+                "cta": "Install Now",
+                "cta_color": "#FF2D6F",
+                "cta_text_color": "#FFFFFF",
+                "enabled": true,
+                "image_url": "file:///android_asset/cross_promotion/05_interstitial_full_mediaview_1080x1920.png",
+                "title": "Create Lyrical Video Status",
+                "description": "Make lyrical photo videos with your favourite songs",
+                "priority": 1
+              }
+            ]
+          },
+          "rewarded": {
+            "enabled": true,
+            "items": [
+              {
+                "id": "CP_AD_0010",
+                "icon": "https://play-lh.googleusercontent.com/hJevJSBspe2MMrHSS1K6QT4J1ysyJNXQoB6vGXIOs7-vWF-zknBN9Cs2PpfTKHhxUOR8Qa1DwZmhUDTDi_BF=s512",
+                "cta": "Install Now",
+                "cta_color": "#FF2D6F",
+                "cta_text_color": "#FFFFFF",
+                "enabled": true,
+                "image_url": "https://play-lh.googleusercontent.com/1_k8M28E3il9peXbDtYHrgnh8JdpEXPnTxLk-2xnOMns4RTK-G_eg94QWPnbawCoHhPh7RS1JByxKQ_Xe08b=w1080-h1920",
+                "video_url": "",
+                "title": "Create Lyrical Video Status",
+                "description": "Make lyrical photo videos with your favourite songs",
+                "priority": 1
+              }
+            ]
+          }
+        }
+      }
+    ]
+  }
+}
